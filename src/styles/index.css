@@ -1,0 +1,8 @@
+@import './fonts.css';
+@import './tailwind.css';
+@import './theme.css';
+@import './loading-dots.css';
+
+body {
+  font-family: 'Nunito', sans-serif;
+}
